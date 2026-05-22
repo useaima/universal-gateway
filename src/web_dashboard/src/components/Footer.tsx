@@ -26,6 +26,9 @@ export default function Footer() {
             <a href="https://linkedin.com/in/alvinsmukabane" target="_blank" rel="noopener noreferrer" className="light-button-secondary min-w-32">
               LinkedIn
             </a>
+            <a href="#" className="termly-display-preferences light-button-secondary min-w-32">
+              Consent Preferences
+            </a>
           </div>
 
           <p className="text-sm font-medium text-slate-500">© 2026 Orbis by aima. Open-source, self-hosted, and built for real operator control.</p>
