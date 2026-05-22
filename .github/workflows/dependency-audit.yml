@@ -52,7 +52,7 @@ jobs:
           cache-dependency-path: src/web_dashboard/package-lock.json
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Run npm audit
         run: npm audit --omit=dev --audit-level=high
@@ -75,7 +75,7 @@ jobs:
           cache-dependency-path: functions/package-lock.json
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Run npm audit
         run: npm audit --omit=dev --audit-level=high
