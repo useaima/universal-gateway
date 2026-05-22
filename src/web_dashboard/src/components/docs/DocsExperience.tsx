@@ -351,13 +351,13 @@ export default function DocsExperience({ onStart }: DocsExperienceProps) {
       <div className="mx-auto max-w-[1660px] px-4 py-4 md:px-6 md:py-5">
         <header className="light-nav sticky top-4 z-40 mb-6 flex flex-col gap-4 px-5 py-4 md:px-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex items-center gap-3">
-              <img src="/logo.png" alt="Aima Logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
+              <img src="/orbis.png" alt="Orbis logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
               <div>
                 <Link to="/" className="block text-lg font-semibold text-slate-900">
-                  Aima Protocol Docs
+                  Orbis Docs
                 </Link>
                 <p className="text-[12px] font-mono uppercase tracking-[0.22em] text-[#6f4e17]">
-                  Universal Transaction Gateway
+                  Human-approved transaction gateway
                 </p>
               </div>
             </div>

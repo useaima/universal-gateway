@@ -6,9 +6,9 @@
   },
   "miniapp": {
     "version": "1",
-    "name": "Aima Universal Transaction Gateway",
+    "name": "Orbis (UTG)",
     "homeUrl": "https://utg.useaima.com",
-    "iconUrl": "https://utg.useaima.com/logo.png",
+    "iconUrl": "https://utg.useaima.com/orbis.png",
     "splashImageUrl": "https://utg.useaima.com/hero_illustration.png",
     "splashBackgroundColor": "#f7f1e3",
     "subtitle": "Secure AI transaction routing",
@@ -22,7 +22,7 @@
     ],
     "tagline": "Programmable settlement without surrendering custody",
     "heroImageUrl": "https://utg.useaima.com/hero_illustration.png",
-    "ogTitle": "Aima Universal Transaction Gateway",
+    "ogTitle": "Orbis (UTG)",
     "ogDescription": "Programmable financial execution for autonomous AI agents with human-controlled settlement guardrails.",
     "ogImageUrl": "https://utg.useaima.com/hero_illustration.png",
     "screenshotUrls": [
