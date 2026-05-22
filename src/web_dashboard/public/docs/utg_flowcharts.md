@@ -1,4 +1,4 @@
-# Universal Transaction Gateway (UTG) Flowcharts
+# Orbis (UTG) Flowcharts
 
 These diagrams are sanitized repo-local copies of the operator flowcharts used in the docs experience. They avoid local `file:///...` references and point only to checked-in Mermaid or repo-hosted assets.
 

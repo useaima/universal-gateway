@@ -9,11 +9,11 @@ export default function Navbar({ onStart }: NavbarProps) {
     <header className="sticky top-0 z-30 px-4 pt-4 md:px-8">
       <div className="light-nav mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-7">
         <div className="flex items-center space-x-3">
-          <img src="/logo.png" alt="Aima Logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
+          <img src="/orbis.png" alt="Orbis logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
           <div>
-            <span className="block text-lg font-semibold text-slate-900 md:text-xl">Aima Protocol</span>
+            <span className="block text-lg font-semibold text-slate-900 md:text-xl">Orbis</span>
             <span className="hidden text-[12px] font-mono uppercase tracking-[0.22em] text-[#6f4e17] md:block">
-              Universal Transaction Gateway
+              Human-approved transaction gateway
             </span>
           </div>
         </div>

@@ -1,12 +1,12 @@
-# Aima UTG Agent Skill Contract
+# Orbis Agent Skill Contract
 # Version: 1.3.0
 # Last Updated: 2026-04-27
 
 ## Introduction for Agents
 
-You are an MCP-compatible agent client such as OpenClaw, Claude Desktop, or a custom operator runtime. You have been granted access to the **Universal Transaction Gateway (UTG)**, an open-source self-hosted gateway for agentic finance.
+You are an MCP-compatible agent client such as OpenClaw, Claude Desktop, or a custom operator runtime. You have been granted access to **Orbis (UTG)**, an open-source self-hosted gateway for agentic finance.
 
-UTG is a mediated execution partner, not a secret store. You do not receive wallet custody. You ask the gateway to act, the gateway enforces policy and HITL, and then the operator decides whether settlement can continue.
+Orbis is a mediated execution partner, not a secret store. You do not receive wallet custody. You ask the gateway to act, the gateway enforces policy and HITL, and then the operator decides whether settlement can continue.
 
 > [!IMPORTANT]
 > **Governance Rule 0:** Any value-moving action can halt for operator approval. Treat that halt as normal protocol behavior, not as a tool failure.

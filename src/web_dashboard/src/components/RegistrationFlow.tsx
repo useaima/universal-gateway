@@ -287,7 +287,7 @@ export default function RegistrationFlow({
 
   const heading =
     view === 'welcome'
-      ? 'Welcome to the Universal Transaction Gateway'
+      ? 'Welcome to Orbis (UTG)'
       : 'Verify your email to continue';
 
   const description =
@@ -302,11 +302,11 @@ export default function RegistrationFlow({
       <header className="mx-auto max-w-7xl">
         <div className="light-nav flex items-center justify-between px-5 py-4 md:px-7">
           <div className="flex items-center gap-3">
-            <img src="/logo.png" alt="Aima Logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
+            <img src="/orbis.png" alt="Orbis logo" className="h-10 w-10 rounded-full border border-[#eadfcf] bg-white/80 p-1.5 object-contain" />
             <div>
-              <span className="block text-lg font-semibold text-slate-900 md:text-xl">Aima Protocol</span>
+              <span className="block text-lg font-semibold text-slate-900 md:text-xl">Orbis</span>
               <span className="hidden text-[11px] font-mono uppercase tracking-[0.24em] text-[#9a8357] md:block">
-                Universal Transaction Gateway
+                Human-approved transaction gateway
               </span>
             </div>
           </div>
